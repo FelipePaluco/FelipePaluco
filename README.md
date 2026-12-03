@@ -55,14 +55,5 @@ Currently working with:
 
 ---
 
-### 📊 Github Stats
-
-<a href="#">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=felipepaluco&theme=blue-green&hide_border=true"/> 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipepaluco&theme=blue-green&show_icons=true&hide_border=true&layout=compact"/>
-</a>
-
----
-
 Thanks for stopping by!  
 Let’s connect on **[LinkedIn](https://www.linkedin.com/in/felipepaluco/)** or collaborate on something great 🚀  
